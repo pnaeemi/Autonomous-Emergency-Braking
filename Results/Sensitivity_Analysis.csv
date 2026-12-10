@@ -1,0 +1,14 @@
+Scenario,Varied_Parameter,Initial_Speed_kmh,Obstacle_Position_m,Road_Friction,Actual_Delay_s,Actuator_Time_Constant_s,Front_Brake_Ratio,Total_Travel_m,Final_Clearance_m,Stopping_Time_s,Peak_Deceleration_m_s2,Collision_Status,Collision_Velocity_m_s
+Baseline,None,100,100,0.6,0.3,0.15,0.75,91.992,8.008,5.658,6.056,0,
+Speed_30,Initial_Speed,30,100,0.6,0.3,0.15,0.75,95.48,4.524,13.14,5.885,0,
+Speed_50,Initial_Speed,50,100,0.6,0.3,0.15,0.75,95.37,4.628,8.237,5.903,0,
+Friction_03,Road_Friction,100,100,0.3,0.3,0.15,0.75,146.90,-46.91,9.802,3.249,1,17.01
+Friction_09,Road_Friction,100,100,0.9,0.3,0.15,0.75,89.14,10.86,5.422,6.375,0,
+Obstacle_40,Obstacle_Position,100,40,0.6,0.3,0.15,0.75,75.39,-35.39,5.063,6.058,1,20.53
+Obstacle_70,Obstacle_Position,100,70,0.6,0.3,0.15,0.75,75.38,-5.381,5.047,6.058,1,7.971
+Delay_01,Actual_Delay,100,100,0.6,0.1,0.15,0.75,86.78,13.22,5.466,6.058,0,
+Delay_05,Actual_Delay,100,100,0.6,0.5,0.15,0.75,97.19,2.806,5.910,6.056,0,
+Tau_005,Actuator_Time_Constant,100,100,0.6,0.3,0.05,0.75,89.42,10.58,5.584,6.101,0,
+Tau_030,Actuator_Time_Constant,100,100,0.6,0.3,0.30,0.75,95.20,4.80,5.775,6.006,0,
+Beta_060,Front_Brake_Ratio,100,100,0.6,0.3,0.15,0.60,96.77,3.226,5.999,5.598,0,
+Beta_085,Front_Brake_Ratio,100,100,0.6,0.3,0.15,0.85,99.57,0.4337,6.240,5.368,0,

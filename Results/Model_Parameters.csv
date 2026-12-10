@@ -1,0 +1,27 @@
+Category,Parameter,Symbol,Value,Unit,Basis
+Vehicle,Mass,m,1302,kg,Selected vehicle specification; source to be confirmed
+Vehicle,Wheelbase,L,2.7,m,Selected vehicle specification; source to be confirmed
+Vehicle,CG height,h,0.55,m,Engineering assumption
+Vehicle,CG to front axle,lf,1.08,m,Derived from assumed static load distribution
+Vehicle,CG to rear axle,lr,1.62,m,Derived from assumed static load distribution
+Vehicle,Static front load ratio,,0.6,dimensionless,Engineering assumption
+Vehicle,Static rear load ratio,,0.4,dimensionless,Engineering assumption
+Environment,Gravity,g,9.81,m/s^2,Standard approximation
+Environment,Air density,rho,1.225,kg/m^3,Standard atmosphere assumption
+Resistance,Drag coefficient,Cd,0.29,dimensionless,Selected vehicle parameter; source to be confirmed
+Resistance,Frontal area,Af,2.119,m^2,Engineering estimate
+Resistance,Rolling resistance coefficient,f,0.01,dimensionless,Flat asphalt assumption based on course material
+Braking,Road friction,mu,0.6,dimensionless,Baseline scenario assumption
+Braking,Maximum commanded brake force,Fmax,8000,N,Engineering assumption; not OEM specification
+Braking,Front brake distribution,beta,0.75,dimensionless,Engineering assumption supported by load transfer and sensitivity analysis
+Actuator,Transport delay,td,0.3,s,Engineering assumption
+Actuator,Time constant,tau,0.15,s,Engineering assumption
+Controller,Assumed delay,tdc,0.3,s,Fixed controller design parameter
+Controller,Design deceleration,ad,5.5,m/s^2,Controller design assumption
+Controller,Safety margin,ds,5,m,Controller design assumption; not guaranteed clearance
+Scenario,Initial speed,v0,100,km/h,Baseline scenario
+Scenario,Obstacle position,xobs,100,m,Stationary obstacle; baseline scenario
+Simulation,Duration,T,20,s,Final model
+Solver,Maximum step size,,0.01,s,Refined solver
+Solver,Relative tolerance,,1e-6,dimensionless,Refined solver
+Solver,Absolute tolerance,,1e-8,,Refined solver

@@ -1,0 +1,23 @@
+# MATLAB temporary files
+*.asv
+*.m~
+*.autosave
+*.mat~
+
+# Simulink generated files
+*.slxc
+*.slx.autosave
+slprj/
+sccprj/
+*_ert_rtw/
+*_grt_rtw/
+codegen/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/

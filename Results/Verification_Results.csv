@@ -1,0 +1,9 @@
+Test,Method,Initial_Speed_m_s,Road_Friction,Travel_Distance_m,Stopping_Time_s,Peak_Deceleration_m_s2,Final_Clearance_m,Notes
+Model_A,Simulink,27.7778,,60.72,4.3979,6.4655,,Direct brake demand without adhesion limits
+Model_B_Analytical,Analytical,27.7778,0.6,64.18007,4.6538,6.1393,,Direct brake demand; analytical calculation
+Model_B_Original,Simulink,27.7778,0.6,64.18,,6.139,,Initial deceleration approximate from plot
+Model_B_Refined,Simulink,27.7778,0.6,64.18,4.654,6.139,,Max step 0.01; relative tolerance 1e-6; absolute tolerance 1e-8
+AEB_Original,Simulink,27.7778,0.6,91.992,5.658,6.056,8.008,Closed-loop baseline
+AEB_Refined,Simulink,27.7778,0.6,92.00,5.663,6.058,8.003,Closed-loop baseline; refined solver
+Experimental_Reference,Published reference,26.8224,,38.10,,,,125 ft; initial speed assumed and test conditions not confirmed
+Experimental_Comparison,Simulink,26.8224,0.9,56.69,4.25,6.45,,Direct brake demand; assumed friction; preliminary comparison only
